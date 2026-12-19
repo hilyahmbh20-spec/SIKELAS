@@ -1,3 +1,0 @@
-streamlit
-pandas
-streamlit-geolocation==0.0.1
