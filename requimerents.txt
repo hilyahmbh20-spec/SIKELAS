@@ -1,3 +1,3 @@
 streamlit
 pandas
-streamlit-geolocation
+streamlit-geolocation==0.0.1
